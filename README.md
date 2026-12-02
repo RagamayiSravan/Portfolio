@@ -50,8 +50,8 @@ ragamayi-portfolio/
 ## Local Installation & Development
 
 ```bash
-git clone https://github.com/RagamayiSravan/ragamayi-portfolio.git
-cd ragamayi-portfolio
+git clone https://github.com/RagamayiSravan/Portfolio.git
+cd Portfolio
 npm install
 npm run dev
 ```
@@ -73,7 +73,7 @@ npm run preview
 
 ## Deployment on Vercel
 
-1. Push this repository to GitHub (`ragamayi-portfolio`).
+1. Push this repository to GitHub (`https://github.com/RagamayiSravan/Portfolio`).
 2. Import the repository in [Vercel](https://vercel.com) (Framework Preset: **Vite**, Build Command: `npm run build`, Output Directory: `dist`).
 3. Optional: Configure `RESEND_API_KEY` (or `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`) and `CONTACT_TO_EMAIL` in Vercel Project Settings -> Environment Variables to enable server-side contact form email delivery.
 4. Deploy to production.
