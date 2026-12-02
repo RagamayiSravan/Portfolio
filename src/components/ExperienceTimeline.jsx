@@ -57,6 +57,32 @@ export default function ExperienceTimeline({ items }) {
             </p>
           )}
 
+          {job.companyApplications && job.companyApplications.length > 0 && (
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {job.companyApplications.map((app) => (
+                <div
+                  key={app.name}
+                  className="rounded-xl border border-blue-100 bg-blue-50/50 p-4 dark:border-sky-500/20 dark:bg-sky-950/30"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <h4 className="font-display text-sm font-bold text-[#0a1628] dark:text-white">
+                      {app.name}
+                    </h4>
+                    <span className="rounded-md bg-white px-2 py-0.5 font-mono text-[10px] font-semibold text-blue-700 ring-1 ring-blue-200/80 dark:bg-slate-900 dark:text-sky-300 dark:ring-sky-500/30">
+                      Company App
+                    </span>
+                  </div>
+                  <p className="mt-0.5 text-xs font-medium text-blue-700 dark:text-sky-300">
+                    {app.tagline}
+                  </p>
+                  <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                    {app.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          )}
+
           <ul className="mt-4 space-y-2.5">
             {job.responsibilities.map((item, idx) => (
               <li

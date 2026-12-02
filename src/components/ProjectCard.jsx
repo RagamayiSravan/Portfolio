@@ -23,8 +23,14 @@ export default function ProjectCard({ project, onOpenDetails }) {
           {project.shortDescription}
         </p>
 
+        {project.extendedExplanation && (
+          <p className="mt-2.5 text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+            {project.extendedExplanation}
+          </p>
+        )}
+
         <ul className="mt-4 space-y-1.5">
-          {project.highlights.slice(0, 2).map((line, index) => (
+          {project.highlights.map((line, index) => (
             <li
               key={index}
               className="flex items-start gap-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400"

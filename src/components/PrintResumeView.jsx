@@ -48,6 +48,15 @@ export default function PrintResumeView() {
               {job.focusArea && (
                 <p className="text-[11px] font-semibold text-blue-800">{job.focusArea}</p>
               )}
+              {job.companyApplications && job.companyApplications.length > 0 && (
+                <div className="mt-1 space-y-1">
+                  {job.companyApplications.map((app) => (
+                    <p key={app.name} className="text-[11px] leading-snug">
+                      <strong>{app.name}</strong> ({app.tagline}): {app.description}
+                    </p>
+                  ))}
+                </div>
+              )}
               <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[11px] leading-snug">
                 {job.responsibilities.map((item, idx) => (
                   <li key={idx}>{item}</li>
@@ -84,6 +93,11 @@ export default function PrintResumeView() {
                   ({project.technologies.join(", ")})
                 </span>
               </p>
+              {project.extendedExplanation && (
+                <p className="mt-0.5 text-[11px] leading-snug text-slate-700">
+                  {project.extendedExplanation}
+                </p>
+              )}
               <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-[11px] leading-snug">
                 {project.highlights.map((item, idx) => (
                   <li key={idx}>{item}</li>

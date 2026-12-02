@@ -264,6 +264,16 @@ function generateFormattedPortfolioPdf() {
       addWrappedText(job.focusArea, { fontSize: 9.2, bold: true, color: blue, lineGap: 12 });
     }
 
+    if (job.companyApplications && job.companyApplications.length > 0) {
+      for (const app of job.companyApplications) {
+        addWrappedText(`${app.name} — ${app.tagline}: ${app.description}`, {
+          fontSize: 9.1,
+          indent: 8,
+          lineGap: 12.5,
+        });
+      }
+    }
+
     for (const bullet of job.responsibilities) {
       addWrappedText(`•  ${bullet}`, { fontSize: 9.2, indent: 8, lineGap: 12.5 });
     }
@@ -280,11 +290,19 @@ function generateFormattedPortfolioPdf() {
   // Personal Projects
   addSectionHeading("Personal Projects");
   for (const project of projects) {
-    ensureSpace(36);
+    ensureSpace(40);
     addWrappedText(
       `${project.title} (${project.technologies.join(", ")})`,
       { fontSize: 10, bold: true, color: dark, lineGap: 13 }
     );
+    if (project.extendedExplanation) {
+      addWrappedText(project.extendedExplanation, {
+        fontSize: 9.1,
+        color: slate,
+        indent: 8,
+        lineGap: 12.5,
+      });
+    }
     for (const item of project.highlights) {
       addWrappedText(`•  ${item}`, { fontSize: 9.2, indent: 8, lineGap: 12.5 });
     }

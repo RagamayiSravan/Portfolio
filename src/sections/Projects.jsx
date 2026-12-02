@@ -28,10 +28,10 @@ export default function Projects() {
         <SectionTitle
           eyebrow="Personal Projects"
           title="Selected Builds & Engineering Architecture"
-          subtitle="Projects built with React.js, ASP.NET Core, Node.js, SQL Server, Supabase, and external APIs."
+          subtitle="Independent personal projects built with React.js, ASP.NET Core, Node.js, SQL Server, Supabase, and external APIs."
         />
 
-        <div className="grid gap-6 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {resumeData.projects.map((project) => (
             <ProjectCard
               key={project.id}
@@ -83,6 +83,12 @@ export default function Projects() {
               <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                 {selectedProject.shortDescription}
               </p>
+
+              {selectedProject.extendedExplanation && (
+                <p className="mt-3 rounded-xl border border-slate-200/80 bg-slate-50 p-3.5 text-xs leading-relaxed text-slate-600 dark:border-slate-800 dark:bg-slate-900/70 dark:text-slate-300">
+                  {selectedProject.extendedExplanation}
+                </p>
+              )}
 
               <div className="mt-5">
                 <h4 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">

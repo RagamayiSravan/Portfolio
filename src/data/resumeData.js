@@ -230,27 +230,43 @@ export const resumeData = {
       role: "Junior Software Engineer",
       duration: "Nov 2026 – Present",
       location: "Hyderabad, Telangana",
-      focusArea: "Web Application Development",
+      focusArea: "Enterprise Web Applications & SAP Integration",
       isCurrent: true,
+      companyApplications: [
+        {
+          name: "TenXDesk",
+          tagline: "Enterprise Project, Workflow & Support Management Platform",
+          description:
+            "Contributed to Zoho-style enterprise modules covering project and task management, milestones, timesheets, workload tracking, support ticket management, SLA tracking, automated email notifications, and interactive Syncfusion UI components.",
+        },
+        {
+          name: "10XHCT",
+          tagline: "Enterprise Costing, Quotations & SAP Business One System",
+          description:
+            "Worked on costing sheets, sales quotations, SAP Business One integration, SAP HANA, multi-level approval workflows, financial reports, barcode printing, Crystal Reports, and automated PDF generation.",
+        },
+      ],
       responsibilities: [
-        "Built and enhanced application modules using Syncfusion components, improving UI functionality and user experience.",
-        "Collaborated on backend logic, API development, and database operations to deliver efficient and production-ready solutions.",
-        "Developed a full-stack web application similar to Zoho, implementing complete workflow management using ASP.NET, ADO.NET, Repository Pattern, and Interfaces.",
-        "Implemented role-based access control (RBAC) with dynamic menu rendering based on user roles and authorization.",
-        "Built interactive UI features using Syncfusion components, including grids, filters, and dynamic forms.",
-        "Contributed to a gym management system, implementing features using DataTables for efficient data handling and display.",
-        "Designed and implemented barcode printing solutions integrated with SAP, enabling seamless product labeling and printing workflows.",
+        "Built and enhanced full-stack application modules using ASP.NET Core, ASP.NET, ADO.NET, REST APIs, and SQL Server following Repository Pattern and Interfaces.",
+        "Implemented Role-Based Access Control (RBAC) with dynamic menu rendering based on user roles and authorization.",
+        "Built interactive UI modules using Syncfusion components (grids, filters, dynamic forms) and contributed to a gym management system using DataTables.",
+        "Collaborated on backend logic, API development, database operations, and SAP-integrated barcode printing workflows for production-ready delivery.",
       ],
       technologies: [
+        "ASP.NET Core",
         "ASP.NET",
         "ADO.NET",
+        "REST APIs",
+        "SQL Server",
         "Repository Pattern",
         "Interfaces",
-        "Syncfusion",
         "RBAC",
+        "Syncfusion",
+        "SAP Business One",
+        "SAP HANA",
+        "Crystal Reports",
+        "PDF Generation",
         "DataTables",
-        "SAP Integration",
-        "SQL Server",
       ],
     },
     {
@@ -282,36 +298,14 @@ export const resumeData = {
 
   projects: [
     {
-      id: "tenxdesk-enterprise",
-      title: "TenXDesk — Workflow & Retail SAP Integration",
-      category: "Enterprise & SAP Integration",
-      illustrationType: "enterprise",
-      shortDescription:
-        "Full-stack enterprise workflow management platform (similar to Zoho) with RBAC authorization, Syncfusion UI, and Retail SAP barcode integration.",
-      technologies: [
-        "ASP.NET",
-        "ADO.NET",
-        "Repository Pattern",
-        "Syncfusion",
-        "SQL Server",
-        "SAP Integration",
-      ],
-      highlights: [
-        "Developed TenXDesk, a full-stack workflow management web application similar to Zoho, using ASP.NET, ADO.NET, Repository Pattern, and Interfaces.",
-        "Implemented Role-Based Access Control (RBAC) with dynamic menu rendering and built interactive Syncfusion grids, filters, and dynamic forms.",
-        "Designed and implemented Retail SAP-integrated barcode printing solutions for seamless product labeling and printing workflows.",
-      ],
-      githubUrl: "",
-      liveUrl: "",
-      linkNote: "Enterprise project at TENX Software Foundations LLC — public links unavailable.",
-    },
-    {
       id: "ecommerce-website",
       title: "E-commerce Website",
       category: "Frontend & Storefront",
       illustrationType: "ecommerce",
       shortDescription:
-        "Feature-rich e-commerce platform with product filtering, sorting, cart management, and optimized API performance.",
+        "Feature-rich e-commerce storefront built with React.js, Fake Store APIs, and SQL, supporting dynamic product filtering, sorting, cart management, and optimized API loading.",
+      extendedExplanation:
+        "Designed to replicate a complete online shopping workflow: product listings are fetched via Fake Store APIs, filtered and sorted smoothly on the client, and managed through a responsive shopping cart backed by structured SQL data modeling and reduced-latency API calls.",
       technologies: ["React.js", "Fake Store APIs", "SQL"],
       highlights: [
         "Developed a feature-rich e-commerce platform with product filtering, sorting, and cart management functionalities.",
@@ -328,7 +322,9 @@ export const resumeData = {
       category: "Backend & Security",
       illustrationType: "backend",
       shortDescription:
-        "Scalable backend system engineered for user authentication, role-based access control, and inventory management.",
+        "Scalable ASP.NET Core and SQL Server backend architecture engineered for secure JWT authentication, role-based access control (RBAC), and inventory management.",
+      extendedExplanation:
+        "Structured around clean RESTful endpoints in ASP.NET Core connected to SQL Server, enforcing stateless JWT token verification and role-based permissions so inventory operations and protected resources remain secure and maintainable.",
       technologies: ["ASP.NET Core", "SQL Server"],
       pdfTechNote: "Listed in PDF as 'API.Net Core, SQL Server'",
       highlights: [
@@ -345,7 +341,9 @@ export const resumeData = {
       category: "Full-Stack & AI",
       illustrationType: "chatbot",
       shortDescription:
-        "AI-powered chatbot built with React.js and Node.js, featuring JWT session storage in Supabase and Hugging Face API integration.",
+        "Full-stack AI-powered chatbot built with React.js and Node.js, integrating the Hugging Face API for intelligent responses and Supabase for secure JWT session storage.",
+      extendedExplanation:
+        "Connects an interactive React.js chat interface to a Node.js API layer that forwards prompts to the Hugging Face API, persists JWT authentication tokens securely in Supabase for session continuity, and optimizes request handling for faster responses.",
       technologies: ["React.js", "Node.js", "Supabase", "Hugging Face API"],
       highlights: [
         "Developed an AI-powered chatbot application using React.js for the frontend and Node.js for the backend.",
