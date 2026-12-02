@@ -1,0 +1,29 @@
+{
+  "name": "ragamayi-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate:pdf": "node scripts/generate-portfolio-assets.mjs",
+    "prebuild": "node scripts/generate-portfolio-assets.mjs",
+    "build": "vite build",
+    "lint": "oxlint src api scripts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "jspdf": "^3.0.1",
+    "lucide-react": "^0.511.0",
+    "nodemailer": "^7.0.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@vitejs/plugin-react": "^4.5.0",
+    "oxlint": "^0.16.12",
+    "tailwindcss": "^4.1.7",
+    "vite": "^6.3.5"
+  }
+}

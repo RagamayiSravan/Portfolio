@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071120" />
+      <stop offset="55%" stop-color="#0F1F3D" />
+      <stop offset="100%" stop-color="#172E5A" />
+    </linearGradient>
+    <radialGradient id="ogGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(135) scale(520)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)" />
+  <rect width="1200" height="630" fill="url(#ogGlow)" />
+  <rect x="56" y="56" width="1088" height="518" rx="28" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="2" fill="#0B172E" fill-opacity="0.55" />
+  <rect x="96" y="108" width="176" height="36" rx="18" fill="#1D4ED8" fill-opacity="0.28" stroke="#60A5FA" stroke-opacity="0.45" />
+  <text x="184" y="131" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#93C5FD" letter-spacing="1.2">LIVE RESUME PORTFOLIO</text>
+  <text x="96" y="232" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="68" font-weight="800" fill="#FFFFFF">Pilli Ragamayi</text>
+  <text x="96" y="294" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="34" font-weight="600" fill="#60A5FA">Full-Stack Developer</text>
+  <text x="96" y="362" font-family="Inter, Arial, sans-serif" font-size="24" fill="#CBD5E1">Building scalable, user-friendly, and high-performance web applications.</text>
+  <text x="96" y="402" font-family="Inter, Arial, sans-serif" font-size="20" fill="#94A3B8">React.js  •  .NET / .NET Core  •  ASP.NET Core  •  SQL Server  •  SAP Integration</text>
+  <rect x="96" y="468" width="230" height="46" rx="10" fill="#2563EB" />
+  <text x="211" y="497" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF">Hyderabad, Telangana</text>
+  <text x="356" y="497" font-family="JetBrains Mono, monospace" font-size="17" fill="#93C5FD">ragamayi2001@gmail.com</text>
+</svg>

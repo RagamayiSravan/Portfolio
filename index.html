@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pilli Ragamayi | Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Live resume and developer portfolio of Pilli Ragamayi — Full-Stack Developer proficient in React.js, .NET, .NET Core, ASP.NET Core, and SQL Server. Based in Hyderabad, Telangana, India."
+    />
+    <meta
+      name="keywords"
+      content="Pilli Ragamayi, Ragamayi Pilli, Full-Stack Developer, React.js, .NET Core, ASP.NET Core, SQL Server, Syncfusion, SAP Integration, Hyderabad"
+    />
+    <meta name="author" content="Pilli Ragamayi" />
+    <meta name="theme-color" content="#0a1628" />
+
+    <!-- Open Graph / LinkedIn / WhatsApp Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ragamayi Pilli – Personal Portfolio" />
+    <meta property="og:title" content="Pilli Ragamayi | Full-Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-Stack Developer experienced in React.js, .NET Core, ASP.NET Core, SQL Server, RBAC, and SAP integration. View experience, projects, and downloadable resume."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pilli Ragamayi | Full-Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Full-Stack Developer building scalable, user-friendly, and high-performance web applications."
+    />
+    <meta name="twitter:image" content="/og-image.svg" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on first paint -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("ragamayi-theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (stored === "dark" || (!stored && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
