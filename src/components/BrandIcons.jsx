@@ -17,6 +17,48 @@ export function GitHubIcon({ className = "h-4 w-4" }) {
 }
 
 export function ProjectIllustration({ type }) {
+  if (type === "enterprise") {
+    return (
+      <svg viewBox="0 0 400 210" className="h-full w-full" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="entGrad" x1="0" y1="0" x2="400" y2="210" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#081224" />
+            <stop offset="100%" stopColor="#1E3A8A" />
+          </linearGradient>
+        </defs>
+        <rect width="400" height="210" fill="url(#entGrad)" />
+        <rect x="26" y="24" width="348" height="162" rx="14" fill="#0F1F3D" stroke="#60A5FA" strokeOpacity="0.32" />
+        {/* Sidebar / RBAC nav */}
+        <rect x="40" y="38" width="66" height="134" rx="8" fill="#13294B" stroke="#38BDF8" strokeOpacity="0.25" />
+        <rect x="48" y="50" width="50" height="10" rx="5" fill="#38BDF8" fillOpacity="0.9" />
+        <rect x="48" y="70" width="44" height="7" rx="3.5" fill="#94A3B8" fillOpacity="0.7" />
+        <rect x="48" y="85" width="48" height="7" rx="3.5" fill="#60A5FA" fillOpacity="0.7" />
+        <rect x="48" y="100" width="40" height="7" rx="3.5" fill="#94A3B8" fillOpacity="0.6" />
+        <rect x="48" y="142" width="50" height="18" rx="6" fill="#2563EB" fillOpacity="0.45" stroke="#60A5FA" strokeOpacity="0.5" />
+        {/* Workflow grid + SAP barcode module */}
+        <rect x="120" y="38" width="144" height="64" rx="8" fill="#16294E" stroke="#60A5FA" strokeOpacity="0.25" />
+        <rect x="132" y="50" width="76" height="8" rx="4" fill="#E2E8F0" fillOpacity="0.9" />
+        <rect x="132" y="66" width="120" height="8" rx="4" fill="#60A5FA" fillOpacity="0.45" />
+        <rect x="132" y="80" width="96" height="8" rx="4" fill="#38BDF8" fillOpacity="0.45" />
+        <rect x="120" y="112" width="240" height="60" rx="8" fill="#16294E" stroke="#38BDF8" strokeOpacity="0.28" />
+        {/* Barcode bars */}
+        <rect x="134" y="126" width="4" height="32" fill="#E2E8F0" />
+        <rect x="142" y="126" width="2" height="32" fill="#E2E8F0" />
+        <rect x="148" y="126" width="6" height="32" fill="#E2E8F0" />
+        <rect x="158" y="126" width="3" height="32" fill="#E2E8F0" />
+        <rect x="165" y="126" width="5" height="32" fill="#E2E8F0" />
+        <rect x="174" y="126" width="2" height="32" fill="#E2E8F0" />
+        <rect x="180" y="126" width="6" height="32" fill="#E2E8F0" />
+        <rect x="202" y="130" width="88" height="8" rx="4" fill="#38BDF8" />
+        <rect x="202" y="145" width="124" height="8" rx="4" fill="#94A3B8" fillOpacity="0.7" />
+        {/* SAP / Syncfusion badge */}
+        <rect x="276" y="38" width="84" height="64" rx="8" fill="#1D4ED8" fillOpacity="0.35" stroke="#38BDF8" strokeOpacity="0.45" />
+        <circle cx="318" cy="64" r="14" fill="#38BDF8" fillOpacity="0.3" stroke="#60A5FA" strokeWidth="2" />
+        <rect x="294" y="86" width="48" height="6" rx="3" fill="#E2E8F0" fillOpacity="0.85" />
+      </svg>
+    );
+  }
+
   if (type === "ecommerce") {
     return (
       <svg viewBox="0 0 400 210" className="h-full w-full" fill="none" aria-hidden="true">

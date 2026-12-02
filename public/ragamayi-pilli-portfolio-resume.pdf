@@ -5,12 +5,15 @@
 /Parent 1 0 R
 /Resources 2 0 R
 /MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Annots [
+<</Type /Annot /Subtype /Link /Rect [44. 749.1699999999999591 224.0000000000000568 738.8199999999999363] /Border [0 0 0] /A <</S /URI /URI (https://ragamayi-portfolio.vercel.app) >> >>
+]
 /Contents 4 0 R
 >>
 endobj
 4 0 obj
 <<
-/Length 9163
+/Length 9186
 >>
 stream
 0.200025 w
@@ -44,367 +47,374 @@ BT
 (LinkedIn: https://www.linkedin.com/in/ragamayi2001/  |  GitHub: https://github.com/RagamayiSravan) Tj
 ET
 BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+44. 740.8899999999999864 Td
+(Portfolio: https://ragamayi-portfolio.vercel.app) Tj
+ET
+BT
 /F2 11 Tf
 12.6499999999999986 TL
 0.059 0.122 0.239 rg
-44. 734.8899999999999864 Td
+44. 722.8899999999999864 Td
 (PROFESSIONAL SUMMARY) Tj
 ET
 0.15 0.39 0.92 RG
 1. w
-44. 729.8899999999999864 m
-551.2799999999999727 729.8899999999999864 l
+44. 717.8899999999999864 m
+551.2799999999999727 717.8899999999999864 l
 S
 BT
 /F1 9.5 Tf
 10.9249999999999989 TL
 0.059 0.09 0.165 rg
-44. 715.8899999999999864 Td
+44. 703.8899999999999864 Td
 (Full-Stack Developer with hands-on experience in developing scalable and user-friendly applications. Proficient in) Tj
 ET
 BT
 /F1 9.5 Tf
 10.9249999999999989 TL
 0.059 0.09 0.165 rg
-44. 702.8899999999999864 Td
+44. 690.8899999999999864 Td
 (React.js, .NET, .NET Core, and SQL Server. Skilled in building reusable UI components, optimizing application) Tj
 ET
 BT
 /F1 9.5 Tf
 10.9249999999999989 TL
 0.059 0.09 0.165 rg
-44. 689.8899999999999864 Td
+44. 677.8899999999999864 Td
 (performance, and integrating frontend applications with secure APIs. Passionate about developing modern web) Tj
 ET
 BT
 /F1 9.5 Tf
 10.9249999999999989 TL
 0.059 0.09 0.165 rg
-44. 676.8899999999999864 Td
+44. 664.8899999999999864 Td
 (applications with high performance and seamless user experiences.) Tj
 ET
 BT
 /F2 11 Tf
 12.6499999999999986 TL
 0.059 0.122 0.239 rg
-44. 655.8899999999999864 Td
+44. 643.8899999999999864 Td
 (WORK EXPERIENCE) Tj
 ET
 0.15 0.39 0.92 RG
 1. w
-44. 650.8899999999999864 m
-551.2799999999999727 650.8899999999999864 l
+44. 638.8899999999999864 m
+551.2799999999999727 638.8899999999999864 l
 S
 BT
 /F2 10.5 Tf
 12.0749999999999993 TL
 0.059 0.09 0.165 rg
-44. 636.8899999999999864 Td
+44. 624.8899999999999864 Td
 (TENX Software Foundations LLC — Junior Software Engineer) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.2 0.255 0.333 rg
-369.0299999999999727 636.8899999999999864 Td
+369.0299999999999727 624.8899999999999864 Td
 (Nov 2026 – Present  |  Hyderabad, Telangana) Tj
 ET
 BT
 /F2 9.2 Tf
 10.5799999999999983 TL
 0.145 0.388 0.922 rg
-44. 622.8899999999999864 Td
+44. 610.8899999999999864 Td
 (Web Application Development) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 610.8899999999999864 Td
+52. 598.8899999999999864 Td
 (•  Built and enhanced application modules using Syncfusion components, improving UI functionality and user experience.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 598.3899999999999864 Td
+52. 586.3899999999999864 Td
 (•  Collaborated on backend logic, API development, and database operations to deliver efficient and production-ready) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 585.8899999999999864 Td
+52. 573.8899999999999864 Td
 (solutions.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 573.3899999999999864 Td
+52. 561.3899999999999864 Td
 (•  Developed a full-stack web application similar to Zoho, implementing complete workflow management using ASP.NET,) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 560.8899999999999864 Td
+52. 548.8899999999999864 Td
 (ADO.NET, Repository Pattern, and Interfaces.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 548.3899999999999864 Td
+52. 536.3899999999999864 Td
 (•  Implemented role-based access control \(RBAC\) with dynamic menu rendering based on user roles and authorization.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 535.8899999999999864 Td
+52. 523.8899999999999864 Td
 (•  Built interactive UI features using Syncfusion components, including grids, filters, and dynamic forms.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 523.3899999999999864 Td
+52. 511.3899999999999864 Td
 (•  Contributed to a gym management system, implementing features using DataTables for efficient data handling and) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 510.8899999999999864 Td
+52. 498.8899999999999864 Td
 (display.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 498.3899999999999864 Td
+52. 486.3899999999999864 Td
 (•  Designed and implemented barcode printing solutions integrated with SAP, enabling seamless product labeling and) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 485.8899999999999864 Td
+52. 473.8899999999999864 Td
 (printing workflows.) Tj
 ET
 BT
 /F2 10.5 Tf
 12.0749999999999993 TL
 0.059 0.09 0.165 rg
-44. 467.3899999999999864 Td
+44. 455.3899999999999864 Td
 (Mak Arena Solutions Private Limited — Junior Developer) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.2 0.255 0.333 rg
-362.189999999999884 467.3899999999999864 Td
+362.189999999999884 455.3899999999999864 Td
 (Sep 2023 – Mar 2025  |  Hyderabad, Telangana) Tj
 ET
 BT
 /F2 9.2 Tf
 10.5799999999999983 TL
 0.145 0.388 0.922 rg
-44. 453.3899999999999864 Td
+44. 441.3899999999999864 Td
 (Full-Stack Web & E-Commerce Development) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 441.3899999999999864 Td
+52. 429.3899999999999864 Td
 (•  Developed responsive and dynamic web applications using React.js, HTML, CSS, and JavaScript.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 428.8899999999999864 Td
+52. 416.8899999999999864 Td
 (•  Built reusable UI components and improved application performance by 70% through optimization techniques.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 416.3899999999999864 Td
+52. 404.3899999999999864 Td
 (•  Integrated frontend with ASP.NET Core APIs for seamless data exchange and real-time updates.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 403.8899999999999864 Td
+52. 391.8899999999999864 Td
 (•  Implemented JWT-based authentication and authorization, ensuring secure user access and data protection.) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 391.3899999999999864 Td
+52. 379.3899999999999864 Td
 (•  Developed a feature-rich E-commerce application with product filtering, sorting, and cart management, improving user) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-52. 378.8899999999999864 Td
+52. 366.8899999999999864 Td
 (experience and engagement.) Tj
 ET
 BT
 /F2 11 Tf
 12.6499999999999986 TL
 0.059 0.122 0.239 rg
-44. 352.3899999999999864 Td
+44. 340.3899999999999864 Td
 (TECHNICAL SKILLS) Tj
 ET
 0.15 0.39 0.92 RG
 1. w
-44. 347.3899999999999864 m
-551.2799999999999727 347.3899999999999864 l
+44. 335.3899999999999864 m
+551.2799999999999727 335.3899999999999864 l
 S
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-44. 333.3899999999999864 Td
+44. 321.3899999999999864 Td
 (Programming Languages: JavaScript, TypeScript, SQL, C, HTML, CSS, Python, C#) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-44. 320.3899999999999864 Td
+44. 308.3899999999999864 Td
 (Back-End Development: Node.js, .NET Core, ASP.NET Core, REST APIs, SQL Server) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-44. 307.3899999999999864 Td
+44. 295.3899999999999864 Td
 (Version Control & Tools: Git, GitHub, VS Code, Visual Studio) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-44. 294.3899999999999864 Td
+44. 282.3899999999999864 Td
 (Cloud & Hosting: Supabase, Firebase, Render, Monster) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-44. 281.3899999999999864 Td
+44. 269.3899999999999864 Td
 (Frameworks, Patterns & Integrations: React.js, Syncfusion, ADO.NET, Repository Pattern, Interfaces, DataTables, JWT) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
-44. 268.3899999999999864 Td
+44. 256.3899999999999864 Td
 (Authentication, SAP Integration) Tj
 ET
 BT
 /F2 11 Tf
 12.6499999999999986 TL
 0.059 0.122 0.239 rg
-44. 247.3899999999999864 Td
+44. 235.3899999999999864 Td
 (PERSONAL PROJECTS) Tj
 ET
 0.15 0.39 0.92 RG
 1. w
-44. 242.3899999999999864 m
-551.2799999999999727 242.3899999999999864 l
+44. 230.3899999999999864 m
+551.2799999999999727 230.3899999999999864 l
 S
 BT
 /F2 10 Tf
 11.5 TL
 0.059 0.09 0.165 rg
-44. 228.3899999999999864 Td
-(E-commerce Website \(React.js, Fake Store APIs, SQL\)) Tj
+44. 216.3899999999999864 Td
+(TenXDesk — Workflow & Retail SAP Integration \(ASP.NET, ADO.NET, Repository Pattern, Syncfusion, SQL) Tj
 ET
 BT
-/F1 9.2 Tf
-10.5799999999999983 TL
+/F2 10 Tf
+11.5 TL
 0.059 0.09 0.165 rg
-52. 215.3899999999999864 Td
-(•  Developed a feature-rich e-commerce platform with product filtering, sorting, and cart management functionalities.) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 202.8899999999999864 Td
-(•  Integrated Fake Store APIs to simulate real-world product data, enabling realistic testing and user interactions.) Tj
+44. 203.3899999999999864 Td
+(Server, SAP Integration\)) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.059 0.09 0.165 rg
 52. 190.3899999999999864 Td
+(•  Developed TenXDesk, a full-stack workflow management web application similar to Zoho, using ASP.NET, ADO.NET,) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 177.8899999999999864 Td
+(Repository Pattern, and Interfaces.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 165.3899999999999864 Td
+(•  Implemented Role-Based Access Control \(RBAC\) with dynamic menu rendering and built interactive Syncfusion grids,) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 152.8899999999999864 Td
+(filters, and dynamic forms.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 140.3899999999999864 Td
+(•  Designed and implemented Retail SAP-integrated barcode printing solutions for seamless product labeling and printing) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 127.8899999999999864 Td
+(workflows.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+44. 111.3899999999999864 Td
+(E-commerce Website \(React.js, Fake Store APIs, SQL\)) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 98.3899999999999864 Td
+(•  Developed a feature-rich e-commerce platform with product filtering, sorting, and cart management functionalities.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 85.8899999999999864 Td
+(•  Integrated Fake Store APIs to simulate real-world product data, enabling realistic testing and user interactions.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 73.3899999999999864 Td
 (•  Optimized API calls and reduced load times, improving application performance and user experience.) Tj
-ET
-BT
-/F2 10 Tf
-11.5 TL
-0.059 0.09 0.165 rg
-44. 173.8899999999999864 Td
-(Web Application Backend Development \(ASP.NET Core, SQL Server\)) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 160.8899999999999864 Td
-(•  Designed and developed a scalable backend system for handling user authentication, role-based access control, and) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 148.3899999999999864 Td
-(inventory management.) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 135.8899999999999864 Td
-(•  Implemented secure authentication using JWT tokens, ensuring data protection and user privacy.) Tj
-ET
-BT
-/F2 10 Tf
-11.5 TL
-0.059 0.09 0.165 rg
-44. 119.3899999999999864 Td
-(AI Chatbot Application \(React.js, Node.js, Supabase, Hugging Face API\)) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 106.3899999999999864 Td
-(•  Developed an AI-powered chatbot application using React.js for the frontend and Node.js for the backend.) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 93.8899999999999864 Td
-(•  Implemented user authentication with JWT, securely storing tokens in Supabase for session management.) Tj
-ET
-BT
-/F1 9.2 Tf
-10.5799999999999983 TL
-0.059 0.09 0.165 rg
-52. 81.3899999999999864 Td
-(•  Optimized API requests to minimize response time and improve interaction flow.) Tj
 ET
 endstream
 endobj
@@ -418,54 +428,110 @@ endobj
 endobj
 6 0 obj
 <<
-/Length 860
+/Length 2242
 >>
 stream
 1. w
 0.15 0.39 0.92 RG
 BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+44. 797.8899999999999864 Td
+(Web Application Backend Development \(ASP.NET Core, SQL Server\)) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 784.8899999999999864 Td
+(•  Designed and developed a scalable backend system for handling user authentication, role-based access control, and) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 772.3899999999999864 Td
+(inventory management.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 759.8899999999999864 Td
+(•  Implemented secure authentication using JWT tokens, ensuring data protection and user privacy.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+44. 743.3899999999999864 Td
+(AI Chatbot Application \(React.js, Node.js, Supabase, Hugging Face API\)) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 730.3899999999999864 Td
+(•  Developed an AI-powered chatbot application using React.js for the frontend and Node.js for the backend.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 717.8899999999999864 Td
+(•  Implemented user authentication with JWT, securely storing tokens in Supabase for session management.) Tj
+ET
+BT
+/F1 9.2 Tf
+10.5799999999999983 TL
+0.059 0.09 0.165 rg
+52. 705.3899999999999864 Td
+(•  Optimized API requests to minimize response time and improve interaction flow.) Tj
+ET
+BT
 /F2 11 Tf
 12.6499999999999986 TL
 0.059 0.122 0.239 rg
-44. 789.8899999999999864 Td
+44. 680.8899999999999864 Td
 (EDUCATION) Tj
 ET
 0.15 0.39 0.92 RG
 1. w
-44. 784.8899999999999864 m
-551.2799999999999727 784.8899999999999864 l
+44. 675.8899999999999864 m
+551.2799999999999727 675.8899999999999864 l
 S
 BT
 /F2 10 Tf
 11.5 TL
 0.059 0.09 0.165 rg
-44. 770.8899999999999864 Td
+44. 661.8899999999999864 Td
 (B.Tech in Electronics and Communications Engineering) Tj
 ET
 BT
 /F1 9.2 Tf
 10.5799999999999983 TL
 0.2 0.255 0.333 rg
-44. 757.8899999999999864 Td
+44. 648.8899999999999864 Td
 (Guru Nanak Institute of Technical Campus — Passed Out: 2023  |  CGPA: 7.5) Tj
 ET
 BT
 /F2 11 Tf
 12.6499999999999986 TL
 0.059 0.122 0.239 rg
-44. 736.8899999999999864 Td
+44. 627.8899999999999864 Td
 (CERTIFICATIONS) Tj
 ET
 0.15 0.39 0.92 RG
 1. w
-44. 731.8899999999999864 m
-551.2799999999999727 731.8899999999999864 l
+44. 622.8899999999999864 m
+551.2799999999999727 622.8899999999999864 l
 S
 BT
 /F1 9.5 Tf
 10.9249999999999989 TL
 0.059 0.09 0.165 rg
-44. 717.8899999999999864 Td
+44. 608.8899999999999864 Td
 (•  Amazon Web Services Internship – Teachnook) Tj
 ET
 endstream
@@ -640,7 +706,7 @@ endobj
 21 0 obj
 <<
 /Producer (jsPDF 3.0.4)
-/CreationDate (D:20261202144411+05'30')
+/CreationDate (D:20261202151604+05'30')
 >>
 endobj
 22 0 obj
@@ -654,35 +720,35 @@ endobj
 xref
 0 23
 0000000000 65535 f 
-0000010415 00000 n 
-0000012240 00000 n 
+0000012018 00000 n 
+0000013843 00000 n 
 0000000015 00000 n 
-0000000152 00000 n 
-0000009367 00000 n 
-0000009504 00000 n 
-0000010478 00000 n 
-0000010603 00000 n 
-0000010733 00000 n 
-0000010866 00000 n 
-0000011004 00000 n 
-0000011128 00000 n 
-0000011257 00000 n 
-0000011389 00000 n 
-0000011525 00000 n 
-0000011653 00000 n 
-0000011780 00000 n 
-0000011909 00000 n 
-0000012042 00000 n 
-0000012144 00000 n 
-0000012490 00000 n 
-0000012576 00000 n 
+0000000349 00000 n 
+0000009587 00000 n 
+0000009724 00000 n 
+0000012081 00000 n 
+0000012206 00000 n 
+0000012336 00000 n 
+0000012469 00000 n 
+0000012607 00000 n 
+0000012731 00000 n 
+0000012860 00000 n 
+0000012992 00000 n 
+0000013128 00000 n 
+0000013256 00000 n 
+0000013383 00000 n 
+0000013512 00000 n 
+0000013645 00000 n 
+0000013747 00000 n 
+0000014093 00000 n 
+0000014179 00000 n 
 trailer
 <<
 /Size 23
 /Root 22 0 R
 /Info 21 0 R
-/ID [ <965F7B822C397A903F7A7B855B9668B7> <965F7B822C397A903F7A7B855B9668B7> ]
+/ID [ <B1AE3414006829027B69AEE4135FBE44> <B1AE3414006829027B69AEE4135FBE44> ]
 >>
 startxref
-12680
+14283
 %%EOF

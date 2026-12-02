@@ -59,6 +59,7 @@ export const resumeData = {
     emailHref: "mailto:ragamayi2001@gmail.com",
     linkedin: "https://www.linkedin.com/in/ragamayi2001/",
     github: "https://github.com/RagamayiSravan",
+    portfolioUrl: "https://ragamayi-portfolio.vercel.app",
     /**
      * Replaceable via `src/assets/profile/`.
      * Leave as "" when no photo is added to show the clean geometric monogram.
@@ -280,6 +281,30 @@ export const resumeData = {
   ],
 
   projects: [
+    {
+      id: "tenxdesk-enterprise",
+      title: "TenXDesk — Workflow & Retail SAP Integration",
+      category: "Enterprise & SAP Integration",
+      illustrationType: "enterprise",
+      shortDescription:
+        "Full-stack enterprise workflow management platform (similar to Zoho) with RBAC authorization, Syncfusion UI, and Retail SAP barcode integration.",
+      technologies: [
+        "ASP.NET",
+        "ADO.NET",
+        "Repository Pattern",
+        "Syncfusion",
+        "SQL Server",
+        "SAP Integration",
+      ],
+      highlights: [
+        "Developed TenXDesk, a full-stack workflow management web application similar to Zoho, using ASP.NET, ADO.NET, Repository Pattern, and Interfaces.",
+        "Implemented Role-Based Access Control (RBAC) with dynamic menu rendering and built interactive Syncfusion grids, filters, and dynamic forms.",
+        "Designed and implemented Retail SAP-integrated barcode printing solutions for seamless product labeling and printing workflows.",
+      ],
+      githubUrl: "",
+      liveUrl: "",
+      linkNote: "Enterprise project at TENX Software Foundations LLC — public links unavailable.",
+    },
     {
       id: "ecommerce-website",
       title: "E-commerce Website",

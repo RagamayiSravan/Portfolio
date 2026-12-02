@@ -229,7 +229,16 @@ function generateFormattedPortfolioPdf() {
   );
   y += 12;
   doc.text(`LinkedIn: ${personal.linkedin}  |  GitHub: ${personal.github}`, marginX, y);
-  y += 10;
+  y += 12;
+  if (personal.portfolioUrl) {
+    doc.setTextColor(...blue);
+    doc.textWithLink(`Portfolio: ${personal.portfolioUrl}`, marginX, y, {
+      url: personal.portfolioUrl,
+    });
+    y += 10;
+  } else {
+    y += 2;
+  }
 
   // Summary
   addSectionHeading("Professional Summary");

@@ -231,7 +231,15 @@ export default function Contact() {
                   className="inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-blue-500"
                 >
                   <Download className="h-3.5 w-3.5" />
-                  Download Resume PDF
+                  Original PDF
+                </a>
+                <a
+                  href={personal.generatedResumePath}
+                  download={personal.generatedResumeFileName}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-sky-400/40 bg-sky-500/20 px-3.5 py-2 text-xs font-semibold text-sky-100 transition hover:bg-sky-500/30"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  Updated PDF (with Portfolio Link)
                 </a>
                 <button
                   type="button"

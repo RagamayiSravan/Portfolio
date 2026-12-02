@@ -16,6 +16,11 @@ export default function PrintResumeView() {
         <p className="text-xs text-slate-700">
           LinkedIn: {personal.linkedin} | GitHub: {personal.github}
         </p>
+        {personal.portfolioUrl && (
+          <p className="text-xs font-medium text-blue-800">
+            Portfolio: {personal.portfolioUrl}
+          </p>
+        )}
       </header>
 
       <section className="mt-4">
